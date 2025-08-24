@@ -1,0 +1,159 @@
+:root {
+    --Stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(30, 10%, 34%);
+    --Stone-900: hsl(24, 5%, 18%);
+
+    --Brown-800: hsl(14, 45%, 36%);
+
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(330, 100%, 98%);
+
+    --main-margin: 30px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Young Serif';
+    position: relative;
+}
+
+body p {
+    Font-size: 16px
+}
+
+.container {
+    margin-left: 100px;
+    margin-right: 100px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-radius: 80px;
+}
+
+.container {
+    width: 100%;
+}
+
+@media (min-width: 576px) {
+    .container {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin-left: 50px;
+        margin-right: 50px;
+        padding-left: 50px;
+        padding-right: 50px;
+        width: 720px;
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        margin-left: 75px;
+        margin-right: 75px;
+        padding-left: 75px;
+        padding-right: 75px;
+        width: calc(960px - 200px);
+    }
+}
+
+
+@media (min-width: 1200px) {
+    .container {
+        width: calc(100% - 200px);
+    }
+}
+
+.subtitle {
+    font-size: 30px;
+    color: var(--Brown-800);
+    margin: var(--main-margin) 0;
+}
+
+.image {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+    overflow: hidden;
+    border-radius: 30px;
+    transition: 0.4s all;
+
+}
+
+.image:hover {
+    border-radius: 40px;
+
+}
+
+.image img {
+    width: 100%;
+    transition: 0.2s all;
+}
+
+.image:hover img {
+    transform: scale(1.3) translateY(7px);
+}
+
+.main-info h1 {
+    font-size: 40px;
+    margin-bottom: var(--main-margin);
+}
+
+.time {
+    position: relative;
+    background-color: var(--Rose-50);
+    padding: 30px;
+    margin: var(--main-margin) 0;
+}
+
+.time h2 {
+    color: var(--Rose-800);
+}
+
+
+.time ul li {
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+    padding-left: 30px;
+}
+
+.ing {
+    margin: var(--main-margin) 0;
+}
+
+.ing ul li {
+    margin: 10px;
+    padding-left: 15px;
+}
+
+.inst {
+    margin: var(--main-margin) 0;
+}
+
+.inst ul {
+    list-style-type: decimal;
+    padding: 0 20px;
+}
+
+.inst ul ::marker {
+    color: var(--Brown-800);
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Outfit';
+}
+
+.inst ul li {
+    margin: 20px 0;
+    padding-left: 10px;
+}
